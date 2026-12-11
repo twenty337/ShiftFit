@@ -1,0 +1,2 @@
+ShiftFit Android PWA
+Upload all files in this folder to a new GitHub repository. In Settings > Pages choose Deploy from a branch, main, / (root), Save. Open the published HTTPS address in Android Chrome and choose Install app. Open online once, then test airplane mode. Export/restore backups to transfer existing workout data. The site code is public on free GitHub Pages; personal logs remain in browser storage. No cloud sync.
